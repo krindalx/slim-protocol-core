@@ -2,6 +2,12 @@
 
 [![npm version](https://img.shields.io/npm/v/slim-protocol-core.svg)](https://www.npmjs.com/package/slim-protocol-core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![CI](https://github.com/krindalx/slim-protocol-core/workflows/CI/badge.svg)](https://github.com/krindalx/slim-protocol-core/actions)
+[![codecov](https://codecov.io/gh/krindalx/slim-protocol-core/branch/main/graph/badge.svg)](https://codecov.io/gh/krindalx/slim-protocol-core)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue.svg)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Downloads](https://img.shields.io/npm/dm/slim-protocol-core.svg)](https://www.npmjs.com/package/slim-protocol-core)
 
 **SLIM** (Structured Lightweight Interchange Markup) - Token-efficient data serialization for AI/LLM applications.
 

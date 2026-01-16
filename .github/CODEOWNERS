@@ -1,0 +1,13 @@
+# Default owners for everything in the repo
+* @krindalx
+
+# Source code owners
+/src/ @krindalx
+/tests/ @krindalx
+
+# Documentation owners
+*.md @krindalx
+/docs/ @krindalx
+
+# CI/CD configuration
+/.github/ @krindalx
